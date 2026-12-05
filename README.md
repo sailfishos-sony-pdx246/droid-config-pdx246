@@ -73,7 +73,8 @@ Checked out at `$ANDROID_ROOT/hybris/droid-configs`:
 - **Network, sensors, NFC:** connman's interface blacklist, the WLAN start,
   sensorfw waiting for the AIDL sensors HAL, NFC-A/B polling.
 - **Other:** the CSD hardware list, the camera labels, the ssu community board
-  mapping.
+  mapping, the port's package repository (ssu feature `adaptation-community`,
+  one repository per Sailfish OS release).
 - **Flashing and kernel updates:** `boot/flash-config.sh` (the steps for
   droid-hal-configs' `flash.sh`: fastbootd first, slot a only),
   `boot/flash-preflight.sh` and `boot/flashing-README.txt`, which go into the
