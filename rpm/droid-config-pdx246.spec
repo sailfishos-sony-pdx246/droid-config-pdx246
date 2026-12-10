@@ -82,6 +82,8 @@ Requires: waydroid >= 1.6.3
 # from another repository must not replace it.
 Requires: waydroid(vendor-view)
 Requires: waydroid-gbinder-config-hybris
+# Android parts for the channel's images: a window per Android app
+Requires: waydroid-overlay-pdx246
 Recommends: waydroid-runner
 
 %description waydroid
@@ -89,7 +91,8 @@ Device glue for Waydroid on the Sony Xperia 10 VI: the container's view of
 /vendor without the vendor's copies of the libraries the Android 13 image
 ships itself, the container's binder nodes in /dev, a check that keeps the
 container off the phone's own binder, and the download channel with the
-Android images the port is tested with. Also masks lxc@multi-user.service,
+Android images the port is tested with, with the Android parts built for
+them (a window per Android app). Also masks lxc@multi-user.service,
 which the lxc package's enabled template unit would start (and fail) at
 every boot.
 
