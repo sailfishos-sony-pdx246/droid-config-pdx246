@@ -61,7 +61,9 @@ Requires: hybris-libsensorfw-qt5-binder >= 0.15.2
 Requires: bluebinder
 
 # Telephony: IRadio 1.6 on slot1 and slot2, used through radioInterface 1.5
-Requires: ofono-binder-plugin
+# Local build with the upstream fix for phones without an active eSIM (in 1.1.42):
+# before it, the lock screen waits forever for the state of the empty eSIM.
+Requires: ofono-binder-plugin >= 1.1.28+pdx246
 Requires: dummy_netd
 
 # Vibra
@@ -139,9 +141,9 @@ Obsoletes: jolla-devicelock-plugin-encsfa
 Requires: sailfish-device-encryption
 
 # For GPS
-# Local build of mer-hybris/geoclue-providers-hybris 0.3.1 with an AIDL
+# Local build of mer-hybris/geoclue-providers-hybris 0.3.2 with an AIDL
 # interface-version check (hybris/mw/geoclue-providers-hybris, branch
-# pdx246-0.3.1): pdx246's vendor serves AIDL IGnss V1, which lacks start and
+# pdx246-0.3.2): pdx246's vendor serves AIDL IGnss V1, which lacks start and
 # setPositionMode, and 0.3.0 used it anyway.
 Requires: geoclue-provider-hybris-binder >= 0.3.1
 
